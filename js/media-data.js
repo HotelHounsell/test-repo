@@ -1,0 +1,182 @@
+/**
+ * ============================================================================
+ * MEDIA-DATA.JS - Visual Catalog (Photos & Videos)
+ * ============================================================================
+ * Add or modify your images and videos here.
+ * You can reference local files in `assets/media/` or external CDN/cloud URLs.
+ */
+
+window.MEDIA_CATALOG = [
+  {
+    id: 1,
+    type: "video",
+    title: "Alpine Mist & Glacial Peaks",
+    description: "Aerial 4K cinematic drone reel capturing early morning low fog over the Swiss alpine peaks and glacial ridges.",
+    album: "Cinematic Reels",
+    src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    thumb: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    duration: "0:15",
+    date: "2026-10-18",
+    location: "Zermatt, Switzerland",
+    resolution: "4K UHD • 3840 × 2160",
+    camera: "DJI Inspire 3 • Zenmuse X9-8K Air",
+    tags: ["Drone", "Mountains", "Cinematic", "4K", "Aerial"]
+  },
+  {
+    id: 2,
+    type: "photo",
+    title: "Golden Hour in Kyoto Bamboo Grove",
+    description: "Sunlight piercing through the towering bamboo stalks in Arashiyama during peak golden hour, creating vertical light beams.",
+    album: "Travel & Nature",
+    src: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80",
+    date: "2026-09-24",
+    location: "Arashiyama, Kyoto, Japan",
+    resolution: "8256 × 5504 • 45 MP",
+    camera: "Sony A7R V • FE 24-70mm f/2.8 GM II",
+    tags: ["Travel", "Japan", "Landscape", "Golden Hour"]
+  },
+  {
+    id: 3,
+    type: "photo",
+    title: "Minimalist Concrete & Glass Atrium",
+    description: "Architectural study of brutalist geometry and rhythmic shadow patterns inside a contemporary modern art museum.",
+    album: "Urban & Design",
+    src: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    date: "2026-08-11",
+    location: "Berlin, Germany",
+    resolution: "6000 × 4000 • 24 MP",
+    camera: "Leica Q3 • Summilux 28mm f/1.7 ASPH",
+    tags: ["Architecture", "Minimalism", "Black & White", "Urban"]
+  },
+  {
+    id: 4,
+    type: "video",
+    title: "Pacific Coastline Ocean Swell",
+    description: "High frame-rate 120fps slow-motion capture of emerald ocean rollers breaking against the rugged Big Sur cliffs.",
+    album: "Cinematic Reels",
+    src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    thumb: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    duration: "0:15",
+    date: "2026-07-30",
+    location: "Big Sur, California, USA",
+    resolution: "4K UHD • 120 FPS",
+    camera: "RED Komodo 6K • Canon RF 70-200mm f/2.8L",
+    tags: ["Ocean", "Slow Motion", "Waves", "4K", "California"]
+  },
+  {
+    id: 5,
+    type: "photo",
+    title: "Dramatic Studio Chiaroscuro Portrait",
+    description: "Controlled Rembrandt lighting portrait emphasizing natural expression, subtle texture and cinematic tonal depth.",
+    album: "Portraits & Studio",
+    src: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    date: "2026-06-19",
+    location: "Studio 4B, New York",
+    resolution: "9504 × 6336 • 60 MP",
+    camera: "Hasselblad X2D 100C • XCD 90mm f/2.5 V",
+    tags: ["Portrait", "Studio", "Chiaroscuro", "Editorial"]
+  },
+  {
+    id: 6,
+    type: "photo",
+    title: "Lofoten Islands Aurora Borealis",
+    description: "Vibrant solar storm ribbons dancing across snowy peaks and frozen fjords under pristine sub-zero arctic skies.",
+    album: "Travel & Nature",
+    src: "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80",
+    date: "2026-02-14",
+    location: "Reine, Lofoten Islands, Norway",
+    resolution: "8256 × 5504 • 45 MP",
+    camera: "Nikon Z8 • NIKKOR Z 14-24mm f/2.8 S",
+    tags: ["Northern Lights", "Aurora", "Norway", "Arctic", "Astrophotography"]
+  },
+  {
+    id: 7,
+    type: "video",
+    title: "Neon Reflections — Neo Tokyo Nights",
+    description: "Atmospheric wet-street exploration through Shinjuku neon alleys, capturing rain puddles, taxi reflections and city glow.",
+    album: "Cinematic Reels",
+    src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    thumb: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1200&q=80",
+    duration: "0:12",
+    date: "2026-05-02",
+    location: "Shinjuku, Tokyo, Japan",
+    resolution: "4K UHD • 60 FPS",
+    camera: "Sony FX3 • FE 50mm f/1.2 GM",
+    tags: ["Tokyo", "Cyberpunk", "Neon", "Night", "Cinematic"]
+  },
+  {
+    id: 8,
+    type: "photo",
+    title: "Autumn Mist in the Dolomites",
+    description: "Crisp autumn morning overlooking the jagged peaks of Val di Funes as golden larch trees contrast against pale limestone needles.",
+    album: "Travel & Nature",
+    src: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    date: "2026-10-04",
+    location: "Val di Funes, Dolomites, Italy",
+    resolution: "8256 × 5504 • 45 MP",
+    camera: "Canon EOS R5 • RF 24-105mm f/4L IS USM",
+    tags: ["Dolomites", "Mountains", "Autumn", "Italy", "Landscape"]
+  },
+  {
+    id: 9,
+    type: "photo",
+    title: "Natural Light Editorial Fashion",
+    description: "High-fashion lookbook capture utilizing diffused overcast daylight and clean architectural lines.",
+    album: "Portraits & Studio",
+    src: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80",
+    date: "2026-04-18",
+    location: "Paris, France",
+    resolution: "6000 × 4000 • 24 MP",
+    camera: "Fujifilm GFX 100 II • GF 110mm f/2 R LM WR",
+    tags: ["Fashion", "Editorial", "Portrait", "Paris"]
+  },
+  {
+    id: 10,
+    type: "video",
+    title: "Sahara Desert Twilight Sands",
+    description: "Time-lapse and smooth motion gimbal footage following shifting wind ripples along massive golden sand dunes into starry dusk.",
+    album: "Cinematic Reels",
+    src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+    thumb: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    duration: "0:20",
+    date: "2026-03-08",
+    location: "Erg Chebbi, Merzouga, Morocco",
+    resolution: "4K UHD • 60 FPS",
+    camera: "Sony FX6 • 16-35mm f/2.8 GM",
+    tags: ["Desert", "Morocco", "Dunes", "Twilight", "Time-lapse"]
+  },
+  {
+    id: 11,
+    type: "photo",
+    title: "Geometrical Spiral Staircase",
+    description: "Vortex perspective looking directly down a historic marble spiral staircase in central Florence.",
+    album: "Urban & Design",
+    src: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    date: "2026-01-20",
+    location: "Florence, Italy",
+    resolution: "6000 × 4000 • 24 MP",
+    camera: "Leica SL2-S • Vario-Elmarit-SL 24-70mm f/2.8",
+    tags: ["Architecture", "Symmetry", "Pattern", "Spiral"]
+  },
+  {
+    id: 12,
+    type: "photo",
+    title: "Morning Mist on Lake Bled",
+    description: "Fairytale church island emerging from tranquil autumn morning mist with the Julian Alps glowing in the background.",
+    album: "Travel & Nature",
+    src: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    date: "2026-11-02",
+    location: "Lake Bled, Slovenia",
+    resolution: "8256 × 5504 • 45 MP",
+    camera: "Sony A7R V • FE 70-200mm f/2.8 GM OSS II",
+    tags: ["Landscape", "Lake", "Mist", "Slovenia", "Sunrise"]
+  }
+];
