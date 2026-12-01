@@ -13,7 +13,7 @@ window.MEDIA_CATALOG = [
     title: "Alpine Mist & Glacial Peaks",
     description: "Aerial 4K cinematic drone reel capturing early morning low fog over the Swiss alpine peaks and glacial ridges.",
     album: "Cinematic Reels",
-    src: "https://www.youtube.com/watch?v=N2gEzCxsbuU",
+    src: "https://www.youtube.com/embed/N2gEzCxsbuU",
     thumb: "https://www.youtube.com/watch?v=N2gEzCxsbuU",
     duration: "0:15",
     date: "2026-10-18",
