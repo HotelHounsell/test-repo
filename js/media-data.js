@@ -178,5 +178,19 @@ window.MEDIA_CATALOG = [
     resolution: "8256 × 5504 • 45 MP",
     camera: "Sony A7R V • FE 70-200mm f/2.8 GM OSS II",
     tags: ["Landscape", "Lake", "Mist", "Slovenia", "Sunrise"]
-  }
+  },
+  {
+    id: 13,
+    type: "photo",
+    title: "Geometrical Spiral Staircase",
+    description: "Vortex perspective looking directly down a historic marble spiral staircase in central Florence.",
+    album: "Urban & Design",
+    src: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1800&q=85",
+    thumb: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+    date: "2026-01-20",
+    location: "Florence, Italy",
+    resolution: "6000 × 4000 • 24 MP",
+    camera: "Leica SL2-S • Vario-Elmarit-SL 24-70mm f/2.8",
+    tags: ["Architecture", "Symmetry", "Pattern", "Spiral"]
+  },
 ];
