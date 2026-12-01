@@ -183,14 +183,14 @@ window.MEDIA_CATALOG = [
     id: 13,
     type: "photo",
     title: "ITCrowd summer holiday",
-    description: "Vortex perspective looking directly down a historic marble spiral staircase in central Florence.",
+    description: "ItCrowd summer holiday",
     album: "Urban & Design",
-    src: "https://github.com/HotelHounsell/test-repo/blob/main/assets/ItCrowd summer.png",
-    thumb: "assets/ItCrowd summer.png",
+    src: "https://github.com/HotelHounsell/test-repo/blob/main/assets/ItCrowdsummer.png",
+    thumb: "assets/ItCrowdsummer.png",
     date: "2026-01-20",
     location: "Florence, Italy",
     resolution: "6000 × 4000 • 24 MP",
-    camera: "Leica SL2-S • Vario-Elmarit-SL 24-70mm f/2.8",
+    camera: "Leica",
     tags: ["Architecture", "Symmetry", "Pattern", "Spiral"]
   },
 ];
