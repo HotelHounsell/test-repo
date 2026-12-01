@@ -186,7 +186,7 @@ window.MEDIA_CATALOG = [
     description: "Vortex perspective looking directly down a historic marble spiral staircase in central Florence.",
     album: "Urban & Design",
     src: "https://github.com/HotelHounsell/test-repo/blob/main/assets/ItCrowdsummer.png",
-    thumb: "https://github.com/HotelHounsell/test-repo/blob/main/assets/ItCrowdsummer.png",
+    thumb: "assets/ItCrowd summer.png",
     date: "2026-01-20",
     location: "Florence, Italy",
     resolution: "6000 × 4000 • 24 MP",
