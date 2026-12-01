@@ -185,7 +185,7 @@ window.MEDIA_CATALOG = [
     title: "ITCrowd summer holiday",
     description: "ItCrowd summer holiday",
     album: "Urban & Design",
-    src: "https://github.com/HotelHounsell/test-repo/main/assets/ItCrowdsummer.png",
+    src: "assets/ItCrowdsummer.png",
     thumb: "assets/ItCrowdsummer.png",
     date: "2026-01-20",
     location: "Florence, Italy",
