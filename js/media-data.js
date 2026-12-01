@@ -185,8 +185,8 @@ window.MEDIA_CATALOG = [
     title: "Geometrical Spiral Staircase",
     description: "Vortex perspective looking directly down a historic marble spiral staircase in central Florence.",
     album: "Urban & Design",
-    src: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1800&q=85",
-    thumb: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+  src: "assets/media/photos/ItCrowd summer.png", // path relative to index.html
+  thumb: "assets/media/photos/ItCrowd summer.png",
     date: "2026-01-20",
     location: "Florence, Italy",
     resolution: "6000 × 4000 • 24 MP",
